@@ -60,7 +60,7 @@ export function MovieListPage({ page = 1 }: { page?: number }) {
   return (
     <main className="mx-auto max-w-[1120px] px-6 py-8">
       <div className="mb-6 flex items-center justify-between">
-        <h1 className="text-[1.8rem] font-bold">영화 목록</h1>
+        <h1 className="text-[1.8rem] font-bold">Preview 테스트 중인 영화 목록</h1>
         <div className="flex gap-2">
           {(["small", "large"] as const).map((size) => (
             <button
